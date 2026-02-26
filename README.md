@@ -1,4 +1,4 @@
-# Song Classification via Ensemble Modeling of Audio Features
+# Melodic Signal Processing & Stacked Ensemble Classification
 
 An end-to-end machine learning pipeline to classify humming and whistling audio samples using signal processing and stacked ensemble methods.
 
